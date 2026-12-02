@@ -1,7 +1,7 @@
 ### Script objectives:
 ### This script prepares the coralsnake diet dataset into a format
 ### that can be used for a Dirichlet-process Multinomial State (DPMS) model
-### in Script 08.
+### in 'Script09_Fig4_DPMS_analysis.R'
 
 ## Prepare working directories
 path <- "/PATH/"
