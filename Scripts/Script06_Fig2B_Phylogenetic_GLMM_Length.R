@@ -47,7 +47,7 @@ if(!all(dt$animal %in% tree$tip.label)){
 ## Build phylogenetic inverse matrix
 inv_phylo <- inverseA(phy, nodes = "TIPS", scale = TRUE)$Ainv
 
-## Log-transform masses:
+## Log-transform lengths:
 dt$log_pred <- log(dt$predator_svl, 2)
 dt$log_prey <- log(dt$prey_tl, 2)
 
