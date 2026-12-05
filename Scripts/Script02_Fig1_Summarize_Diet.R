@@ -14,7 +14,7 @@ setwd("/PATH/Datasets")
 coral <- read.csv('Micrurus_squamatabase_data.csv')
 coral[coral == ""] <- NA
 xx <- coral
-xx <- xx[is.na(xx$prey_traditional) == FALSE,]
+xx <- xx[is.na(xx$prey_category) == FALSE,]
 colnames(xx)[1] <- 'obs'
 
 ## Function to summarize diet dataset (based on number of prey items)
@@ -34,7 +34,7 @@ summarize_diet <- function(species, categories, data){
     df <- data[data$predator == sp, ]
     for( jj in 1:length(df$obs)){
       ii <- df$predator[jj]
-      kk <- df$prey_traditional[jj]
+      kk <- df$prey_category[jj]
       uv <- df$predator_voucher[jj]
       vv <- match(df$predator_voucher, uv)
       ww <- which(vv == 1)
@@ -85,7 +85,7 @@ summarize_diet <- function(species, categories, data){
 }
 
 ## Table 1: Apply function to summarize data
-diet.sum <- summarize_diet(xx$predator, xx$prey_traditional, xx)
+diet.sum <- summarize_diet(xx$predator, xx$prey_category, xx)
 
 ## Create summaries of Monadal + Triadal groups
 agg <- read.csv('/PATH/Datasets/aggregate_taxa_R1.csv')
@@ -97,11 +97,11 @@ xx$clade <- agg$clade[index]
 
 # Monadal
 monad <- xx[xx$clade == "Monadal",]
-monad.sum <- summarize_diet(monad$predator, monad$prey_traditional, monad)
+monad.sum <- summarize_diet(monad$predator, monad$prey_category, monad)
 
 # Triadal
 triad <- xx[xx$clade == "Triadal",]
-triad.sum <- summarize_diet(triad$predator, triad$prey_traditional, triad)
+triad.sum <- summarize_diet(triad$predator, triad$prey_category, triad)
 
 ## Generate frequency tables
 freq <- unlist(diet.sum["total_prey",1:9])
@@ -164,7 +164,7 @@ s.amer <- countries[countries %in% c(n.amer, c.amer) == FALSE]
 
 # North America
 geo.NA <- georeferenced[georeferenced$locality_adm0_name %in% n.amer, ]
-geo.NA.sum <- summarize_diet(geo.NA$predator, geo.NA$prey_traditional, geo.NA)
+geo.NA.sum <- summarize_diet(geo.NA$predator, geo.NA$prey_category, geo.NA)
 NAfreq <- unlist(geo.NA.sum["total_prey",1:8])
 NAfreq <- round(( NAfreq / sum(geo.NA.sum["total_prey",1:8]) * geo.NA.sum["total_prey",9] ), 2)
 NAfreq[9] <- 0
@@ -173,7 +173,7 @@ NAfreq <- NAfreq[sort(names(NAfreq))]
 
 # Central America
 geo.CA <- georeferenced[georeferenced$locality_adm0_name %in% c.amer, ]
-geo.CA.sum <- summarize_diet(geo.CA$predator, geo.CA$prey_traditional, geo.CA)
+geo.CA.sum <- summarize_diet(geo.CA$predator, geo.CA$prey_category, geo.CA)
 CAfreq <- unlist(geo.CA.sum["total_prey",1:7])
 CAfreq <- round(( CAfreq / sum(geo.CA.sum["total_prey",1:7]) * geo.CA.sum["total_prey",8] ), 2)
 CAfreq[8:9] <- 0
@@ -182,7 +182,7 @@ CAfreq <- CAfreq[sort(names(CAfreq))]
 
 # South America
 geo.SA <- georeferenced[georeferenced$locality_adm0_name %in% s.amer, ]
-geo.SA.sum <- summarize_diet(geo.SA$predator, geo.SA$prey_traditional, geo.SA)
+geo.SA.sum <- summarize_diet(geo.SA$predator, geo.SA$prey_category, geo.SA)
 SAfreq <- unlist(geo.SA.sum["total_prey",1:8])
 SAfreq <- round(( SAfreq / sum(geo.SA.sum["total_prey",1:8]) * geo.SA.sum["total_prey",9] ), 2)
 SAfreq[9] <- 0
