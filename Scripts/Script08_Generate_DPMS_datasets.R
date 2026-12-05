@@ -117,7 +117,7 @@ for(a in 1:length(species)){
   }
 }
 
-write.csv(bhc_dataset, file = "bhc_dataset_Micrurus_R1.csv", row.names = FALSE)
+write.csv(bhc_dataset, file = "bhc_dataset_Micrurus.csv", row.names = FALSE)
 
 ## Create second dataset based on non-aggregated taxa
 diet_summary <- read.csv("coral_diet_summary_R1.csv", row.names = 1)
