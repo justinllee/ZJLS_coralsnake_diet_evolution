@@ -17,7 +17,7 @@ library(tidyr)
 
 ## Import datasets
 setwd("/PATH/Datasets")
-coral <- read.csv('Micrurus_squamatabase_data_JLL_R1.csv')
+coral <- read.csv('Micrurus_squamatabase_data.csv')
 dt <- coral[!is.na(coral$predator_mass) & !is.na(coral$prey_mass), ]
 dt <- dt[,c("predator", "predator_mass", "prey_mass")]
 agg <- read.csv('Master datasets/aggregate_taxa_R1.csv')
