@@ -17,9 +17,9 @@ library(cowplot)
 library(gridGraphics)
 
 ## Import datasets
-tree <- ape::read.tree("Micrurus_appended_tree_R1.tre")
-phy <- macroevolution::read.newick("Micrurus_appended_tree_R1.tre")
-snakediet <- read.csv("bhc_dataset_Micrurus_R1.csv")
+tree <- ape::read.tree("Micrurus_appended_tree.tre")
+phy <- macroevolution::read.newick("Micrurus_appended_tree.tre")
+snakediet <- read.csv("bhc_dataset_Micrurus.csv")
 
 ## Prepare analysis
 ncat <- length(unique(snakediet$food))
