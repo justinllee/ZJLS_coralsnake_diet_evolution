@@ -33,4 +33,4 @@ adj.tree <- drop.tip(adj.tree, tip = c("Micrurus_albicinctus",
                            "Micrurus_annellatus"))
 
 ## Write new tree
-write.tree(adj.tree, file = "Micrurus_appended_tree_R1.tre")
+write.tree(adj.tree, file = "Micrurus_appended_tree.tre")
