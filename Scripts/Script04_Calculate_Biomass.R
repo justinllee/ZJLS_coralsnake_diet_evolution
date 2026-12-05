@@ -20,16 +20,16 @@ coral <- read.csv('Micrurus_squamatabase_data.csv')
 mass <- coral[!is.na(coral$predator_mass) & !is.na(coral$prey_mass), ]
 
 ## Calculate biomass
-mass_tab <- table(mass$prey_traditional)
+mass_tab <- table(mass$prey_category)
 rel_mass_tab <- (mass_tab / sum(mass_tab)) * 100
 sum(mass$prey_mass)
 
-mcat <- unique(mass$prey_traditional)
+mcat <- unique(mass$prey_category)
 biomass <- NULL
 
 for(mc in 1:length(mcat)){
   mt <- mcat[mc]
-  sum_mass <- mass$prey_mass[mass$prey_traditional == mt]
+  sum_mass <- mass$prey_mass[mass$prey_category == mt]
   biomass[mc] <- sum(sum_mass)
   rm(sum_mass)
 }
