@@ -22,8 +22,8 @@ dt <- coral[!is.na(coral$predator_svl) & !is.na(coral$prey_tl), ]
 dt <- dt[,c("predator", "predator_svl", "prey_tl")]
 dt <- dt[dt$prey_tl != "", ]
 dt$prey_tl <- as.numeric(dt$prey_tl)
-agg <- read.csv('Master datasets/aggregate_taxa_R1.csv')
-tree <- ape::read.tree('Micrurus_appended_tree_R1.tre')
+agg <- read.csv('Master datasets/aggregate_taxa.csv')
+tree <- ape::read.tree('Micrurus_appended_tree.tre')
 
 ## Aggregate taxa in dataset
 colnames(agg)[1] <- "species"
