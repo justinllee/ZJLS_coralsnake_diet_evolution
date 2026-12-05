@@ -8,7 +8,7 @@ setwd(path)
 
 ## Import dataset
 setwd("/PATH/Datasets")
-coral <- read.csv('Micrurus_squamatabase_data_JLL.csv')
+coral <- read.csv('Micrurus_squamatabase_data.csv')
 coral[coral == ""] <- NA
 xx <- coral
 xx <- xx[is.na(xx$prey_traditional) == FALSE,]
