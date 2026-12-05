@@ -17,7 +17,7 @@ tree <- ape::read.tree("Micrurus_appended_tree.tre")
 coral <- read.csv("Micrurus_squamatabase_data.csv")
 coral[coral == ""] <- NA
 xx <- coral
-xx <- xx[is.na(xx$prey_traditional) == FALSE,]
+xx <- xx[is.na(xx$prey_category) == FALSE,]
 colnames(xx)[1] <- 'obs'
 
 ## Drop missing taxa from diet dataset
@@ -48,7 +48,7 @@ summarize_diet <- function(species, categories, data){
     df <- data[data$predator == sp, ]
     for( jj in 1:length(df$obs)){
       ii <- df$predator[jj]
-      kk <- df$prey_traditional[jj]
+      kk <- df$prey_category[jj]
       uv <- df$predator_voucher[jj]
       vv <- match(df$predator_voucher, uv)
       ww <- which(vv == 1)
@@ -97,7 +97,7 @@ summarize_diet <- function(species, categories, data){
 }
 
 ## Apply function to data
-diet_summary <- summarize_diet(xx$predator, xx$prey_traditional, xx)
+diet_summary <- summarize_diet(xx$predator, xx$prey_category, xx)
 diet_summary <- diet_summary[1:43,1:9]
 
 ## Prepare Multinomial Dirichlet model analysis
