@@ -12,9 +12,9 @@ library(ape)
 library(macroevolution)
 
 ## Import datasets
-agg <- read.csv("aggregate_taxa_R1.csv")
-tree <- ape::read.tree("Micrurus_appended_tree_R1.tre")
-coral <- read.csv("Micrurus_squamatabase_data_JLL_R1.csv")
+agg <- read.csv("aggregate_taxa.csv")
+tree <- ape::read.tree("Micrurus_appended_tree.tre")
+coral <- read.csv("Micrurus_squamatabase_data.csv")
 coral[coral == ""] <- NA
 xx <- coral
 xx <- xx[is.na(xx$prey_traditional) == FALSE,]
