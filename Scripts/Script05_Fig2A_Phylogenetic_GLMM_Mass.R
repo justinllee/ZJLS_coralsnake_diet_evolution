@@ -20,8 +20,8 @@ setwd("/PATH/Datasets")
 coral <- read.csv('Micrurus_squamatabase_data.csv')
 dt <- coral[!is.na(coral$predator_mass) & !is.na(coral$prey_mass), ]
 dt <- dt[,c("predator", "predator_mass", "prey_mass")]
-agg <- read.csv('Master datasets/aggregate_taxa_R1.csv')
-tree <- ape::read.tree('Micrurus_appended_tree_R1.tre')
+agg <- read.csv('Master datasets/aggregate_taxa.csv')
+tree <- ape::read.tree('Micrurus_appended_tree.tre')
 
 ## Aggregate taxa in dataset
 colnames(agg)[1] <- "species"
