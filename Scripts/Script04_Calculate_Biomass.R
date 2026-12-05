@@ -14,7 +14,7 @@ library(ape)
 
 ## Import dataset
 setwd("/PATH/Datasets")
-coral <- read.csv('Micrurus_squamatabase_data_JLL.csv')
+coral <- read.csv('Micrurus_squamatabase_data.csv')
 
 ## Subset data to observations with prey and predator mass
 mass <- coral[!is.na(coral$predator_mass) & !is.na(coral$prey_mass), ]
