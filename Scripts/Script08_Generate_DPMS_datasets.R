@@ -141,6 +141,6 @@ for(a in 1:length(species)){
   }
 }
 
-write.csv(bhc_dataset, file = "bhc_dataset2_Micrurus_R1.csv", row.names = FALSE)
+write.csv(bhc_dataset, file = "bhc_dataset2_Micrurus.csv", row.names = FALSE)
 
 ## End script
