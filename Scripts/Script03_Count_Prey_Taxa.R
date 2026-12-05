@@ -11,12 +11,12 @@ setwd("/PATH/Datasets")
 coral <- read.csv('Micrurus_squamatabase_data.csv')
 coral[coral == ""] <- NA
 xx <- coral
-xx <- xx[is.na(xx$prey_traditional) == FALSE,]
+xx <- xx[is.na(xx$prey_category) == FALSE,]
 colnames(xx)[1] <- 'obs'
 
 ## Choose prey category you want to analyze (in this case, lizards)
-unique(xx$prey_traditional)
-yy <- xx[xx$prey_traditional == "lizards",]
+unique(xx$prey_category)
+yy <- xx[xx$prey_category == "lizards",]
 
 ## Count unique prey items in category
 prey <- unique(yy$prey)
