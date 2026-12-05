@@ -88,7 +88,7 @@ summarize_diet <- function(species, categories, data){
 diet.sum <- summarize_diet(xx$predator, xx$prey_category, xx)
 
 ## Create summaries of Monadal + Triadal groups
-agg <- read.csv('/PATH/Datasets/aggregate_taxa_R1.csv')
+agg <- read.csv('/PATH/Datasets/aggregate_taxa.csv')
 colnames(agg)[1] <- "species"
 agg$species <- chartr(" ", "_", agg$species)
 setdiff(agg$species, xx$predator) #species with no data
