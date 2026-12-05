@@ -17,7 +17,7 @@ library(tidyr)
 
 ## Import datasets
 setwd("/PATH/Datasets")
-coral <- read.csv('Micrurus_squamatabase_data_JLL_R1.csv')
+coral <- read.csv('Micrurus_squamatabase_data.csv')
 dt <- coral[!is.na(coral$predator_svl) & !is.na(coral$prey_tl), ]
 dt <- dt[,c("predator", "predator_svl", "prey_tl")]
 dt <- dt[dt$prey_tl != "", ]
