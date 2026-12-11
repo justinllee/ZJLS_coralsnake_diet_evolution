@@ -34,20 +34,26 @@ This script contains a generalized function to analyze the coralsnake diet datas
 - **'Script04_Calculate_Biomass.R':**
 This script calculates the relative biomass of each prey category in the coralsnake diet dataset based on surrogate species. Most of these surrogates come from nutritional values from Zuffi et al. (2010), but nutrient values for fish come from Herawati et al. (2018).
 
-- **'Script05_Fig2A_Phylogenetic_GLMM_Mass.R':**
+- **'Script05_Phylogenetic_GLMM_Mass.R':**
 This script executes a Phylogenetic Generalized Linear Mixed Model to analyze the relationship between predator mass and prey mass in the coralsnake diet dataset,
 
-- **'Script06_Fig2B_Phylogenetic_GLMM_Length.R':**
+- **'Script06_Phylogenetic_GLMM_Length.R':**
 This script executes a Phylogenetic Generalized Linear Mixed Model to analyze the relationship between predator length and prey length in the coralsnake diet dataset,
 
-- **'Script07_Fig3_Plot_Prey_by_SVL.R':**
+- **'Script07_Fig2_Plot_Predator_Prey_Mass_Length.R':**
+This script plots the relationship between predator length and prey length in the coralsnake diet dataset
+
+- **'Script08_Fig3_Plot_Prey_by_SVL.R':**
 This script executes a Phylogenetic Generalized Linear Mixed Model to analyze the relationship between predator length and prey length in the coralsnake diet dataset
 
-- **'Script08_Generate_DPMS_datasets.R':**
-This script prepares the coralsnake diet dataset into a format that can be used for a Dirichlet-process Multinomial State (DPMS) model in the following script ('Script09_Fig4_DPMS_analysis.R').
+- **'Script09_Generate_DPMS_datasets.R':**
+This script prepares the coralsnake diet dataset into a format that can be used for a Dirichlet-process Multinomial State (DPMS) model in subsequent scripts.
 
-- **'Script09_Fig4_DPMS_analysis.R':**
+- **'Script10_Fig4_DPMS_analysis.R':**
 This script conducts the Dirichlet-Process Multinomial state model on the coralsnake diet dataset and plots those states on a modified phylogeny by Title et al. (2024).
+
+- **'Script11_Diet_Breadth.R':**
+Based on the results of the Dirichlet-Process Multinomial state model in Script 10, this script calculates diet breadth scores based on an Inverse Simpson index to determine the relationship between diet sample size (specimen number) and dietary niche breadth.
 
 
 
