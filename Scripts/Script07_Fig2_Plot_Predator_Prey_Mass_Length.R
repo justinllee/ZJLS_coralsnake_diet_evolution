@@ -1,6 +1,5 @@
 ### Script objectives:
-### This script executes a Phylogenetic Generalized Linear Mixed Model 
-### to analyze the relationship between predator length and prey length
+### This script plots the relationship between predator length and prey length
 ### in the coralsnake diet dataset
 
 ## Prepare working directories
