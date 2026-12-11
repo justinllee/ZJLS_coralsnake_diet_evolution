@@ -62,7 +62,7 @@ Grundler MC. 2020. SquamataBase: a natural history database and R package for co
 
 Grundler M, Rabosky DL. 2020. Complex ecological phenotypes on phylogenetic trees: a Markov process model for comparative analysis of multivariate count data. Systematic Biology 69: 1200–1211. https://doi.org/10.1093/sysbio/syaa031. [GitHub repository: https://github.com/blueraleigh/macroevolution]
 
-Herawati VE, Nugroho RA, Pinandoyo, Hutabarat J, Prayitno B, Karnaradjasa O. 2018. The growth performance and nutrient quality of asian swamp eel Monopterus albus in central Java Indonesia in a freshwater aquaculture system with different feeds. Journal of Aquatic Food Product Technology 27: 658–666. doi.org/10.1080/10498850.2018.1483990.
+Herawati VE, Nugroho RA, Pinandoyo, Hutabarat J, Prayitno B, Karnaradjasa O. 2018. The growth performance and nutrient quality of asian swamp eel Monopterus albus in central Java Indonesia in a freshwater aquaculture system with different feeds. Journal of Aquatic Food Product Technology 27: 658–666. https://doi.org/10.1080/10498850.2018.1483990.
 
 Lee JL, McDiarmid RW, Greene HW, Rabosky DL. 2026. Trophic niche representation affects macroevolutionary inference: a case study in elapid snakes. The American Naturalist (in press, online first). https://doi.org/10.1086/743821. [GitHub repository: https://github.com/justinllee/AmNat_trophic_categorization]
 
