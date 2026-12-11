@@ -43,7 +43,7 @@ model.db <- nlme::gls(diet_breadth ~ specimens, data = diet.breadth,
 summary(model.db)
 
 ## Plot
-plot(diet.breadth$diet_breadth ~ log(diet.breadth$specimens), 
+plot(diet.breadth$diet_breadth ~ diet.breadth$specimens), 
      cex = 3, pch = 20, xlab="Log Number of Specimens",
      ylab="Log Diet Breadth", cex.axis = 1, frame = T,
      las = 1, mgp = c(2,0.6,0))
