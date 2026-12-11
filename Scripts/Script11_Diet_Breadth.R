@@ -1,6 +1,6 @@
 ### Script objectives:
 ### Based on the results of the Dirichlet-Process Multinomial state model
-### in Script 09, this script calculates diet breadth scores based on an 
+### in Script 10, this script calculates diet breadth scores based on an 
 ### Inverse Simpson index to determine the relationship between diet 
 ### sample size (specimen number) and dietary niche breadth.
 
