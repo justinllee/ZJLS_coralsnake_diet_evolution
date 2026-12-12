@@ -20,6 +20,28 @@ Modified species list denoting which coralsnake taxa were aggregated under tips 
 
 
 
+## R-packages (dependencies not listed):
+- ape_5.8-1
+- phytools_2.4-4
+- MCMCglmm_2.36
+- coda_0.19-4.1
+- dplyr_1.2.1
+- tidyr_1.3.2
+- RColorBrewer_1.1-3
+- macroevolution_1.0
+- tidyverse_2.0.0
+- ggplot2_4.0.3
+- cowplot_1.2.0
+- gridGraphics_0.5-1
+- nlme_3.1-168
+
+
+R version 4.5.0 (2025-04-11)
+
+Running under: macOS Sequoia 15.7.7
+
+
+
 ## R-scripts:
 
 - **'Script01_Prune_Micrurus_tree.R':**
@@ -167,4 +189,4 @@ Zuffi MAL, Fornasiero S, Picchiotti R, Poli P, Mele M. 2010. Adaptive significan
  
  - "radiation": Assigned elapid subgroup of each predator species for diet record.
 
- - "prey_traditional": Dietary categorization of prey item under the traditional category scheme. This resembles the [T1] category scheme developed by Lee et al. (2026; in press).
+ - "prey_category": Dietary categorization of prey item under the traditional category scheme. This resembles the [T1] category scheme developed by Lee et al. (2026; in press).
